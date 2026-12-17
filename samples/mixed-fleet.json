@@ -1,0 +1,8 @@
+{"devices": [
+ {"name": "home-router", "brand": "GL.iNet", "model": "GL-MT6000", "firmware": "4.11.4", "wifi_driver": "mt_wifi", "dropbear_version": "2024.86", "libtomcrypt": "bundled", "host_key_types": ["ecdsa-sha2-nistp256", "ssh-ed25519"]},
+ {"name": "office-ap", "brand": "ASUS", "model": "RT-AX86U", "firmware": "stock", "wifi_driver": "mt76", "dropbear": false},
+ {"name": "nas-1", "brand": "Synology-class", "model": "embedded", "wifi_driver": "", "dropbear_version": "2026.95", "libtomcrypt": "system", "libtomcrypt_patched": false, "host_key_types": ["ecdsa-sha2-nistp256"]},
+ {"name": "cam-1", "brand": "Xiaomi", "model": "cam", "wifi_driver": "", "dropbear_version": "2026.95", "libtomcrypt": "system-patched", "host_key_types": ["ecdsa-sha2-nistp384"]},
+ {"name": "cam-2", "brand": "TP-Link", "model": "cam", "wifi_driver": "", "dropbear_version": "2026.95", "libtomcrypt": "system", "host_key_types": ["ssh-ed25519"]},
+ {"name": "cam-3", "brand": "Cudy", "model": "cam", "wifi_driver": "", "dropbear_version": "2026.95", "host_key_types": ["ecdsa-sha2-nistp256"]}
+]}
