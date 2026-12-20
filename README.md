@@ -1,5 +1,17 @@
 # Router Exposure Check, an OVIA original
 
+Check routers and embedded devices against the MediaTek mt_wifi Wi-Fi bypasses and Dropbear CVE-2026-146431, from a device inventory, with no probing.
+
+Sample output, on the bundled mixed fleet sample (first device, trimmed):
+
+```text
+home-router (GL.iNet GL-MT6000) -> EXPOSED
+   - MediaTek: EXPOSED -- proprietary mt_wifi driver: WPA2/WPA3 auth bypass, WPA3 key recovery, frame injection and pre-auth DoS; fixes for the core issues are absent from the shipped firmware examined. Remedy on the record: OpenWrt on the open mt76 driver.
+   - Dropbear: EXPOSED -- Dropbear 2024.86 predates the 2026.95 fix; ECDSA host keys in use
+```
+
+Run it: `python3 router_exposure_check.py --inventory samples/mixed-fleet.json`
+
 ## OVIA Inc Studio Lab
 
 OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
